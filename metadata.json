@@ -1,0 +1,6 @@
+{
+  "name": "MYCareerMind",
+  "description": "Your AI Career Coach. No fluff, just results. Professional analysis of CVs, virtual interviews, and defense simulations.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
